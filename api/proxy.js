@@ -13,7 +13,7 @@ export default async function handler(req, res) {
 
   try {
     const url = new URL(req.url, `https://${req.headers.host}`);
-    const targetUrl = ${SCRIPT_URL}${url.search};
+    const targetUrl = `${SCRIPT_URL}${url.search}`;
 
     const fetchOptions = {
       method: req.method,
